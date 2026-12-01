@@ -4,7 +4,9 @@
 
 I develop software and games, create 3D art, and study computer science in Brazil.
 
-[StudiosTiger official website](https://studiostiger.com)
+**Available for work** in software development, game development, and 3D art.
+
+My studio is [Studios Tiger](https://studiostiger.com).
 
 ## Featured project
 

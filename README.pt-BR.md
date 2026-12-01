@@ -4,7 +4,9 @@
 
 Desenvolvo software e jogos, crio arte 3D e estudo ciência da computação no Brasil.
 
-[Site oficial da StudiosTiger](https://studiostiger.com)
+**Estou disponível para trabalhos** em desenvolvimento de software, jogos e arte 3D.
+
+Meu estúdio é a [Studios Tiger](https://studiostiger.com).
 
 ## Projeto em destaque
 
