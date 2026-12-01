@@ -1,17 +1,11 @@
+[English](./README.md)
+
 # Tiger3x
 
-**Desenvolvedor de software e jogos · Artista 3D · Entusiasta de IA**
+Desenvolvo software e jogos, crio arte 3D e estudo ciência da computação no Brasil.
 
-Estudante de Ciência da Computação no Brasil, combinando programação e arte 3D para criar software e experiências interativas. Estou construindo a **[Sarab](https://sarabhub.me/)** com meu sócio e explorando a IA no desenvolvimento e nos processos criativos.
+[Site oficial da StudiosTiger](https://studiostiger.com)
 
-## Projetos em destaque
+## Projeto em destaque
 
-**[Rattib](https://sarabhub.me/)**  
-Um espaço multilíngue para organizar projetos, trabalho com clientes, estudos e foco.
-
-**[Galaxy Pen Mapper](https://github.com/Tiger3x/Galaxy-Pen-Mapper)**  
-Ferramenta experimental para canetas digitais no Windows, desenvolvida com C++20, Win32 e KMDF.
-
-**Também me interesso por:** ferramentas para desenvolvedores · engenharia reversa.
-
-<sub><a href="README.md">English</a></sub>
+O [Galaxy Pen Mapper](https://github.com/Tiger3x/Galaxy-Pen-Mapper) é uma ferramenta experimental em C++20 para usar a caneta Huion PW500 no Galaxy Book3 360 com Windows. A ferramenta reconhece tanto a ponta quanto a borracha da caneta e permite ajustar a sensibilidade à pressão.

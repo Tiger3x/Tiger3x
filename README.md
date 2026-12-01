@@ -1,17 +1,11 @@
+[Português (Brasil)](./README.pt-BR.md)
+
 # Tiger3x
 
-**Software & Game Developer · 3D Artist · AI Enthusiast**
+I develop software and games, create 3D art, and study computer science in Brazil.
 
-Computer Science student based in Brazil, combining programming and 3D art to create software and interactive experiences. I'm co-building **[Sarab](https://sarabhub.me/)** with my business partner and exploring AI for development and creative workflows.
+[StudiosTiger official website](https://studiostiger.com)
 
-## Selected work
+## Featured project
 
-**[Rattib](https://sarabhub.me/)**  
-A multilingual workspace for projects, client work, study and focus.
-
-**[Galaxy Pen Mapper](https://github.com/Tiger3x/Galaxy-Pen-Mapper)**  
-Experimental Windows pen tooling built with C++20, Win32 and KMDF.
-
-**Also interested in:** developer tools · reverse engineering.
-
-<sub><a href="README.pt-BR.md">Português (Brasil)</a></sub>
+[Galaxy Pen Mapper](https://github.com/Tiger3x/Galaxy-Pen-Mapper) is an experimental C++20 tool for using a Huion PW500 pen on the Galaxy Book3 360 running Windows. It handles input from both the pen tip and the eraser and lets you adjust pressure sensitivity.
